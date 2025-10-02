@@ -1,0 +1,17 @@
+/* 1. Import both fonts at the top of the file */
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Double:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@100..900&display=swap');
+
+/* 2. Set the default font for the main body text */
+body {
+  font-family: 'Bitcount Prop Single', sans-serif;
+  font-weight: 300;
+  color: black;
+}
+
+/* 3. Override the font specifically for all heading elements */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Bitcount Prop Double', sans-serif;
+  color: indigo;
+  font-weight: 300;
+}
