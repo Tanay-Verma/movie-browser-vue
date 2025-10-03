@@ -1,3 +1,18 @@
+<script setup lang="ts">
+import { ref } from "vue";
+import { useRouter } from "vue-router";
+
+const searchQuery = ref("");
+const router = useRouter();
+
+const performSearch = () => {
+  if (searchQuery.value.trim()) {
+    router.push(`/search?query=${searchQuery.value}`);
+    searchQuery.value = "";
+  }
+}
+</script>
+
 <template>
   <header class="app-header">
     <RouterLink to="/" class="logo">
@@ -6,7 +21,7 @@
       </h1>
     </RouterLink>
     <div class="search-bar">
-      <input type="text" placeholder="Search for a movie..." />
+      <input type="text" placeholder="Search for a movie..." v-model="searchQuery" @keydown.enter="performSearch" />
     </div>
   </header>
 </template>

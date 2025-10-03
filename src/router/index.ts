@@ -13,6 +13,11 @@ const router = createRouter({
       path: "/movie/:id",
       name: "movie details",
       component: () => import("@/views/MovieDetailsView.vue"),
+    },
+    {
+      path: "/search",
+      name: "search",
+      component: () => import("@/views/SearchView.vue"),
     }
   ],
 })
